@@ -11,7 +11,6 @@
 | `homework-5` | 斐波那契数列 | 汇编语言第五次作业.pdf |
 | `homework-6` | 输出日历，以及参数传递与跳转演示 | 汇编语言第六次作业.pdf |
 | `homework-7` | 改写作业6，在多模块下尝试过程调用及宏汇编机制的实现 | 汇编语言第七次作业.pdf |
-
 | `homework-8` | 工资计算：数据复制、人均收入计算与十进制输出 | [汇编语言第八次作业.pdf](https://github.com/qiying-tongji/myassembly/blob/homework-8/汇编语言第八次作业.pdf)；[实验八编译说明](https://github.com/qiying-tongji/myassembly/blob/homework-8/README_实验八编译说明.txt) |
 
 DOSBox、MASM 和 debug 在 `homework-1`。后面几次作业沿用这套环境。
